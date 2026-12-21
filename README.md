@@ -1,6 +1,6 @@
 # AI-Driven Scientific Discovery
 
-Final group project for the Artificial Intelligence for Scientific Discover.
+Final group project for the Artificial Intelligence for Scientific Discovery course.
 
 **Semester:** Winter Semester 2026/27  
 **Programme:** M.Sc. Applied Computer Science  
